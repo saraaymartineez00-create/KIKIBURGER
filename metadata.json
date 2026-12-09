@@ -1,0 +1,6 @@
+{
+  "name": "Bocado Rápido",
+  "description": "Radar de cupones, menú secreto y recetas de comida rápida en 15 minutos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
